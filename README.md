@@ -17,18 +17,7 @@ Este tutorial recoge la teoría necesaria para empezar a crear y administrar sit
 
 **Cómo usar el tutorial.** Cada unidad empieza con la idea principal, sigue con los conceptos clave y termina con notas para el aula cuando conviene. Al final hay un glosario y preguntas de repaso por unidad.
 
-**Secuenciación orientativa** (ajustable al horario del módulo):
-
-| Bloque | Unidades | Sesiones teóricas aprox. |
-| --- | --- | --- |
-| Fundamentos | 1, 2 y 3 | 1 |
-| Administración de WordPress | 4 y 5 | 2 |
-| Temas y plugins | 6 y 7 | 1 |
-| Maquetación con Elementor | 8 y 9 | 2 |
-| Proyecto: web y blog | 10 y 11 | 2 |
-| Puesta en producción | 12 | 2 |
-
-**Solo herramientas gratuitas.** Todo el tutorial usa software gratuito: WordPress, Elementor en su versión gratuita, y temas y plugins del repositorio oficial. Donde el libro emplea una herramienta de pago, se explica la alternativa gratuita equivalente.
+**Solo herramientas gratuitas.** Todo el tutorial usa software gratuito: WordPress, Elementor en su versión gratuita, y temas y plugins del repositorio oficial. Existen herramientas de pago que pueden resultar atractivas, pero en este tutorial, todo se explica con una alternativa gratuita.
 
 ## Unidad 1. Conocimientos previos y herramientas
 
