@@ -15,8 +15,6 @@ Este tutorial recoge la teoría necesaria para empezar a crear y administrar sit
 - Maquetar páginas con un constructor visual (Elementor) y montar un blog.
 - Dejar la web lista para producción: velocidad, seguridad, copias de seguridad y SEO básico.
 
-**Cómo usar el tutorial.** Cada unidad empieza con la idea principal, sigue con los conceptos clave y termina con notas para el aula cuando conviene. Al final hay un glosario y preguntas de repaso por unidad.
-
 **Solo herramientas gratuitas.** Todo el tutorial usa software gratuito: WordPress, Elementor en su versión gratuita, y temas y plugins del repositorio oficial. Existen herramientas de pago que pueden resultar atractivas, pero en este tutorial, todo se explica con una alternativa gratuita.
 
 ## Unidad 1. Conocimientos previos y herramientas
