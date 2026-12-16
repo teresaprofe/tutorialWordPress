@@ -2,9 +2,96 @@
 
 Dec 16, 2026 · @Profesora Teresa
 
+**Índice**
+
+- [Presentación](#presentación)
+- [Unidad 1. Conocimientos previos y herramientas](#unidad-1-conocimientos-previos-y-herramientas)
+  - [Webs estáticas y dinámicas](#webs-estáticas-y-dinámicas)
+  - [Las piezas que necesita una web con WordPress](#las-piezas-que-necesita-una-web-con-wordpress)
+  - [Las tres formas de ampliar WordPress](#las-tres-formas-de-ampliar-wordpress)
+  - [La comunidad de WordPress](#la-comunidad-de-wordpress)
+- [Unidad 2. Contratar el hosting y el dominio](#unidad-2-contratar-el-hosting-y-el-dominio)
+  - [Tipos de alojamiento web](#tipos-de-alojamiento-web)
+  - [El dominio](#el-dominio)
+  - [Conectar dominio y hosting: DNS](#conectar-dominio-y-hosting-dns)
+  - [Primeros pasos en un hosting nuevo](#primeros-pasos-en-un-hosting-nuevo)
+  - [Entorno de prácticas en el aula](#entorno-de-prácticas-en-el-aula)
+- [Unidad 3. WordPress como CMS](#unidad-3-wordpress-como-cms)
+  - [Qué es un CMS](#qué-es-un-cms)
+  - [Cómo funciona por dentro](#cómo-funciona-por-dentro)
+  - [WordPress.org frente a WordPress.com](#wordpressorg-frente-a-wordpresscom)
+  - [Requisitos del servidor](#requisitos-del-servidor)
+  - [Instalación automática](#instalación-automática)
+  - [Instalación manual](#instalación-manual)
+- [Unidad 4. Conociendo WordPress](#unidad-4-conociendo-wordpress)
+  - [El escritorio y su menú](#el-escritorio-y-su-menú)
+  - [El editor de contenidos](#el-editor-de-contenidos)
+  - [Autoguardado, borradores y revisiones](#autoguardado-borradores-y-revisiones)
+  - [Entradas y páginas](#entradas-y-páginas)
+  - [Categorías y etiquetas](#categorías-y-etiquetas)
+  - [Medios](#medios)
+  - [Comentarios](#comentarios)
+  - [Apariencia y Plugins](#apariencia-y-plugins)
+  - [Usuarios y roles](#usuarios-y-roles)
+  - [Herramientas y Ajustes](#herramientas-y-ajustes)
+- [Unidad 5. Configuración básica de WordPress](#unidad-5-configuración-básica-de-wordpress)
+  - [Detalles importantes](#detalles-importantes)
+- [Unidad 6. Temas y plantillas para WordPress](#unidad-6-temas-y-plantillas-para-wordpress)
+  - [Tipos de tema](#tipos-de-tema)
+  - [Dónde conseguir temas](#dónde-conseguir-temas)
+  - [Precauciones](#precauciones)
+  - [Instalar un tema](#instalar-un-tema)
+  - [El menú Apariencia](#el-menú-apariencia)
+  - [Hello Elementor + Elementor](#hello-elementor--elementor)
+- [Unidad 7. Plugins para WordPress](#unidad-7-plugins-para-wordpress)
+  - [Tipos de plugins](#tipos-de-plugins)
+  - [Dónde conseguirlos](#dónde-conseguirlos)
+  - [Cómo elegir un plugin](#cómo-elegir-un-plugin)
+  - [Instalar un plugin](#instalar-un-plugin)
+  - [Después de activarlo](#después-de-activarlo)
+- [Unidades 8 y 9. Maquetadores visuales y Elementor](#unidades-8-y-9-maquetadores-visuales-y-elementor)
+  - [Por qué Elementor](#por-qué-elementor)
+  - [Qué incluye Elementor gratuito](#qué-incluye-elementor-gratuito)
+  - [Instalación y primeros ajustes](#instalación-y-primeros-ajustes)
+  - [Editar una página con Elementor](#editar-una-página-con-elementor)
+  - [La interfaz del editor](#la-interfaz-del-editor)
+  - [La estructura: contenedores y widgets](#la-estructura-contenedores-y-widgets)
+  - [Atajos de trabajo](#atajos-de-trabajo)
+  - [Diseño responsive](#diseño-responsive)
+  - [Ajustes y estilos globales](#ajustes-y-estilos-globales)
+  - [Plantillas y template kits](#plantillas-y-template-kits)
+  - [Addons](#addons)
+- [Unidades 10 y 11. Crear una web y un blog con Elementor](#unidades-10-y-11-crear-una-web-y-un-blog-con-elementor)
+  - [Flujo de trabajo](#flujo-de-trabajo)
+  - [Elementos comunes: cabecera y pie](#elementos-comunes-cabecera-y-pie)
+  - [Las páginas](#las-páginas)
+  - [Otros elementos](#otros-elementos)
+  - [El blog](#el-blog)
+- [Unidad 12. Plugins y últimos detalles: puesta en producción](#unidad-12-plugins-y-últimos-detalles-puesta-en-producción)
+  - [Abrir la web al público](#abrir-la-web-al-público)
+  - [Velocidad de carga](#velocidad-de-carga)
+  - [Seguridad](#seguridad)
+  - [Copias de seguridad](#copias-de-seguridad)
+  - [SEO básico](#seo-básico)
+  - [Lista de comprobación antes de publicar](#lista-de-comprobación-antes-de-publicar)
+- [Unidad 13. Tienda online con WooCommerce](#unidad-13-tienda-online-con-woocommerce)
+  - [Antes de empezar](#antes-de-empezar)
+  - [Instalación y asistente](#instalación-y-asistente)
+  - [Productos](#productos)
+  - [Pagos](#pagos)
+  - [Envíos](#envíos)
+  - [Impuestos](#impuestos)
+  - [Pedidos](#pedidos)
+  - [Cuentas de cliente y privacidad](#cuentas-de-cliente-y-privacidad)
+  - [Obligaciones legales en España](#obligaciones-legales-en-españa)
+  - [Rendimiento y seguridad](#rendimiento-y-seguridad)
+  - [Lista de comprobación antes de abrir la tienda](#lista-de-comprobación-antes-de-abrir-la-tienda)
+- [Glosario](#glosario)
+- [Preguntas de repaso](#preguntas-de-repaso)
+
 ## Presentación
 
-Este tutorial recoge la teoría necesaria para empezar a crear y administrar sitios web con WordPress en 12 capítulos. Está pensado para alumnado de formación profesional sin experiencia previa en WordPress: cada unidad explica los conceptos, el vocabulario y el porqué de cada herramienta, y deja la parte práctica para el aula.
+Este tutorial recoge la teoría necesaria para empezar a crear y administrar sitios web con WordPress, siguiendo los 12 capítulos del *Curso de WordPress* de Álvaro Fontela, más una unidad propia sobre tiendas online con WooCommerce. Está pensado para alumnado de formación profesional sin experiencia previa en WordPress: cada unidad explica los conceptos, el vocabulario y el porqué de cada herramienta, y deja la parte práctica para el aula.
 
 **Al terminar, el alumnado será capaz de:**
 
@@ -14,18 +101,12 @@ Este tutorial recoge la teoría necesaria para empezar a crear y administrar sit
 - Configurar los ajustes básicos, instalar y elegir temas y plugins con criterio.
 - Maquetar páginas con un constructor visual (Elementor) y montar un blog.
 - Dejar la web lista para producción: velocidad, seguridad, copias de seguridad y SEO básico.
-
-**Solo herramientas gratuitas.** Todo el tutorial usa software gratuito: WordPress, Elementor en su versión gratuita, y temas y plugins del repositorio oficial. Existen herramientas de pago que pueden resultar atractivas, pero en este tutorial, todo se explica con una alternativa gratuita.
+- Montar una tienda online con WooCommerce: productos, pagos, envíos, impuestos y pedidos.
 
 ## Unidad 1. Conocimientos previos y herramientas
 
 Hoy no hace falta saber programar para crear una web profesional: WordPress, junto con temas, plugins y constructores visuales, permite montar sitios completos con poca o ninguna línea de código. Eso sí, dominarlo requiere práctica, y conviene empezar por webs sencillas antes de abordar proyectos complejos.
 
-### La filosofía no-code y low-code
-
-- **No-code**: crear aplicaciones o webs mediante herramientas visuales, sin escribir código.
-- **Low-code**: lo mismo, pero admitiendo pequeñas dosis de código para casos concretos.
-- WordPress nació en 2003–2004 como herramienta para blogs; con la llegada de temas y constructores visuales se convirtió en una plataforma no-code para todo tipo de webs.
 
 ### Webs estáticas y dinámicas
 
@@ -105,8 +186,10 @@ Cuando el dominio y el hosting se contratan juntos, el proveedor configura las D
 
 ### Entorno de prácticas en el aula
 
-Para aprender no hace falta contratar nada. Nosotros usaremos:
+Para aprender no hace falta contratar nada. Hay tres opciones habituales:
 
+- **Servidor local**: XAMPP, Local o contenedores Docker en el propio ordenador.
+- **WordPress Playground**: WordPress completo que funciona dentro del navegador, sin instalar nada. Útil para demostraciones rápidas; no guarda el trabajo de forma permanente salvo que se exporte.
 - **Nube (AWS Academy)**: una instancia EC2 con Linux, Apache, PHP y MySQL/MariaDB (pila LAMP). Simula un VPS real y permite practicar la instalación manual de la unidad 3. Conviene tener en cuenta que la IP pública de la instancia puede cambiar al reiniciar el laboratorio; como WordPress guarda la dirección del sitio en la base de datos, se recomienda usar una IP elástica si el laboratorio lo permite, o actualizar la dirección tras cada reinicio.
 
 ## Unidad 3. WordPress como CMS
@@ -574,6 +657,123 @@ Plugins como Yoast SEO o Rank Math ayudan a gestionar títulos, descripciones, m
 - [ ] Títulos y meta descripciones revisados; mapa del sitio enviado a Search Console
 - [ ] Web revisada en móvil, tableta y escritorio
 
+## Unidad 13. Tienda online con WooCommerce
+
+Para que WordPress funcione como tienda online se instala **WooCommerce**, un plugin gratuito y de código abierto que añade catálogo de productos, carrito, proceso de pago y gestión de pedidos. El plugin no cuesta nada, pero la tienda sí tiene costes: las pasarelas de pago cobran una comisión por venta y el hosting debe tener más recursos que el de una web sencilla.
+
+### Antes de empezar
+
+- **HTTPS obligatorio**: la tienda maneja datos personales y pagos.
+- **Hosting con recursos suficientes**: una tienda hace más consultas a la base de datos que un blog.
+- **Tema compatible**: el tema diseña las páginas de tienda, producto, carrito y pago. Astra, Kadence y Storefront son gratuitos y están preparados para WooCommerce; en un tema de bloques, las plantillas de la tienda se editan desde el editor del sitio.
+- **Plan de negocio claro**: qué se vende, a quién, cómo se cobra y cómo se envía.
+
+### Instalación y asistente
+
+Se instala desde *Plugins → Añadir plugin* y, al activarlo, un asistente pide la dirección de la tienda, el sector, el tipo de productos y la moneda. WooCommerce crea automáticamente cuatro páginas:
+
+| Página | Para qué sirve |
+| --- | --- |
+| Tienda | Catálogo con todos los productos |
+| Carrito | Productos elegidos, cantidades y total |
+| Finalizar compra | Datos del cliente, envío y pago |
+| Mi cuenta | Pedidos, direcciones y datos del cliente registrado |
+
+En el panel aparecen nuevos menús: **WooCommerce** (pedidos, clientes, ajustes y estado del sistema), **Productos**, **Análisis** (ventas e informes) y **Marketing** (cupones).
+
+### Productos
+
+Cada producto tiene nombre, descripción larga y corta, imagen principal y galería, categorías y etiquetas de producto, y estos datos clave:
+
+- **Precio normal** y, si hay oferta, **precio rebajado** (se puede programar por fechas).
+- **SKU**: código de referencia único del producto.
+- **Inventario**: control de stock, cantidad disponible y si se admiten reservas cuando se agota.
+- **Envío**: peso, dimensiones y clase de envío.
+- **Productos enlazados**: *ventas dirigidas* (alternativas mejores, en la ficha) y *ventas cruzadas* (complementos, en el carrito).
+
+| Tipo de producto | Ejemplo |
+| --- | --- |
+| Simple | Un libro, una taza |
+| Variable | Una camiseta con tallas y colores; cada combinación (variación) tiene su precio, stock e imagen |
+| Agrupado | Un pack formado por varios productos que se venden también por separado |
+| Externo o de afiliado | Un producto que se compra en otra web |
+| Virtual o descargable | Un curso online, un e-book: sin envío y, si es descargable, con archivo para el cliente |
+
+Las variaciones se crean a partir de **atributos** (talla, color, material), que se pueden definir una vez para toda la tienda en *Productos → Atributos*.
+
+### Pagos
+
+WooCommerce incluye de serie tres métodos que no necesitan ningún servicio externo: **transferencia bancaria**, **cheque** y **contra reembolso**. Para cobrar con tarjeta u otros medios se añade una **pasarela de pago**, cada una con su plugin gratuito:
+
+- Tarjeta mediante servicios como Stripe o WooPayments.
+- PayPal.
+- El **TPV virtual** de los bancos españoles (Redsys), con el que también se puede ofrecer Bizum.
+
+El plugin de la pasarela es gratuito, pero la pasarela cobra una comisión por cada venta. Todas tienen un **modo de prueba** (sandbox) para simular pagos con tarjetas ficticias.
+
+### Envíos
+
+Los envíos se organizan en **zonas** (por ejemplo, Península, Baleares, Canarias, Unión Europea) y cada zona tiene sus **métodos**:
+
+- **Precio fijo**: una tarifa por pedido, por producto o por clase de envío.
+- **Envío gratuito**: siempre, a partir de un importe mínimo o con cupón.
+- **Recogida en tienda**.
+
+Las **clases de envío** agrupan productos con costes distintos (por ejemplo, “voluminoso”).
+
+### Impuestos
+
+En *WooCommerce → Ajustes → Impuestos* se activa el cálculo, se decide si los precios se introducen con IVA incluido o sin él y se crean las tasas. En España, el IVA tiene un tipo general del 21 %, uno reducido del 10 % y uno superreducido del 4 %, según el producto. Canarias, Ceuta y Melilla no aplican IVA, así que necesitan su propia configuración.
+
+### Pedidos
+
+Cada compra genera un pedido que pasa por distintos **estados**:
+
+| Estado | Significado |
+| --- | --- |
+| Pendiente de pago | Pedido creado, pago no recibido |
+| En espera | Pendiente de confirmar el pago (por ejemplo, una transferencia) |
+| Procesando | Pago recibido; hay que preparar y enviar el pedido |
+| Completado | Pedido enviado o entregado |
+| Cancelado | Anulado por la tienda o el cliente |
+| Reembolsado | Dinero devuelto |
+| Fallido | El pago no se completó o fue rechazado |
+
+El cliente recibe un **correo automático** en cada cambio importante. Los textos y el aspecto de esos correos se ajustan en *WooCommerce → Ajustes → Correos electrónicos*.
+
+### Cuentas de cliente y privacidad
+
+En *Ajustes → Cuentas y privacidad* se decide si se puede comprar sin registrarse (como invitado), si se crea una cuenta durante la compra y cuánto tiempo se conservan los datos de clientes y pedidos. Permitir la compra como invitado reduce los abandonos del carrito.
+
+### Obligaciones legales en España
+
+Una tienda online necesita, además del aviso legal y las políticas de privacidad y cookies (unidad 5):
+
+- **Condiciones generales de contratación**: precios, formas de pago, plazos y costes de envío, garantías y devoluciones.
+- **Derecho de desistimiento**: el consumidor puede devolver la compra en un plazo de 14 días naturales sin dar explicaciones, con algunas excepciones (productos personalizados, perecederos, contenido digital ya descargado…).
+- **Facturas**: hay plugins gratuitos que generan facturas en PDF a partir de los pedidos.
+- Una **casilla de aceptación** de condiciones y privacidad en la página de finalizar compra.
+
+### Rendimiento y seguridad
+
+- La caché de página debe **excluir** *Carrito*, *Finalizar compra* y *Mi cuenta*: son páginas distintas para cada cliente. La mayoría de plugins de caché lo hacen solos, pero hay que comprobarlo.
+- Las **copias de seguridad** deben ser más frecuentes, porque cada día entran pedidos nuevos.
+- Las **actualizaciones** de WooCommerce se prueban antes en una copia de la web (entorno de pruebas o *staging*), porque un fallo detiene las ventas.
+
+### Lista de comprobación antes de abrir la tienda
+
+- [ ] HTTPS activo en toda la web
+- [ ] Productos con precio, stock, fotos y descripción
+- [ ] Pasarelas configuradas y probadas en modo de prueba, y después pasadas a modo real
+- [ ] Zonas y métodos de envío revisados
+- [ ] Impuestos configurados y precios mostrados correctamente
+- [ ] Correos automáticos revisados
+- [ ] Condiciones de contratación, desistimiento, privacidad y cookies publicadas
+- [ ] Compra completa de prueba hecha de principio a fin
+- [ ] Caché excluyendo carrito, pago y cuenta; copias de seguridad programadas
+
+**Nota para el aula.** El alumnado puede montar una tienda completa en su instalación de prácticas usando solo transferencia, contra reembolso y pasarelas en modo de prueba. Así recorre todo el ciclo (producto, carrito, pago, pedido, correo) sin cobrar nada real ni usar datos reales de clientes.
+
 ## Glosario
 
 | Término | También llamado | Significado |
@@ -599,16 +799,91 @@ Plugins como Yoast SEO o Rank Math ayudan a gestionar títulos, descripciones, m
 | Mobile first | — | Diseñar primero para móvil y después para pantallas grandes |
 | Nulled | Pirateado | Tema o plugin de pago distribuido ilegalmente; suele llevar malware |
 | Página | — | Contenido fijo, sin fecha (Inicio, Contacto, Aviso legal) |
+| Pasarela de pago | Payment gateway, TPV virtual | Servicio que cobra los pagos con tarjeta u otros medios por cuenta de la tienda |
 | Plantilla | Template | Diseño reutilizable de una página, sección o parte del sitio |
 | Plugin | Extensión | Complemento que añade funciones a WordPress |
+| Producto variable | — | Producto con variaciones (talla, color) que tienen su propio precio y stock |
 | Repositorio | — | Directorio oficial de temas y plugins gratuitos en wordpress.org |
 | Responsive | Adaptable | Web que se adapta a cualquier tamaño de pantalla |
 | Rol | — | Conjunto de permisos de un usuario (administrador, editor, autor…) |
 | SEO | Posicionamiento orgánico | Técnicas para aparecer en buenos puestos en los buscadores |
 | Shortcode | Código corto | Código entre corchetes que inserta un contenido en cualquier lugar |
+| SKU | Referencia | Código único que identifica un producto en la tienda |
 | SSL / HTTPS | Certificado de seguridad | Cifrado de la comunicación entre navegador y servidor |
 | Tema | Theme, plantilla visual | Paquete que define el aspecto de la web |
 | Tema hijo | Child theme | Tema que hereda otro y guarda solo las personalizaciones |
 | WAF | Cortafuegos de aplicaciones web | Filtro que bloquea peticiones maliciosas |
 | Widget | — | Elemento de contenido que se coloca en una zona del tema o en el editor de Elementor |
+| WooCommerce | — | Plugin gratuito que convierte WordPress en una tienda online |
 
+## Preguntas de repaso
+
+Dos o tres preguntas por unidad para comprobar la comprensión al final de cada sesión.
+
+**Unidad 1**
+
+1. ¿Qué diferencia hay entre un tema, un plugin y un constructor visual? Pon un ejemplo de cada uno.
+2. ¿Por qué no es práctico alojar una web pública en un servidor en casa?
+3. Explica con tus palabras qué hace el DNS cuando escribes un dominio en el navegador.
+
+**Unidad 2**
+
+1. ¿Qué tipo de hosting recomendarías para el blog de una peluquería? ¿Y para una tienda online con mucho tráfico? Justifícalo.
+2. ¿Para qué sirven los registros A y MX?
+3. ¿Qué pasa si no renuevas un dominio?
+
+**Unidad 3**
+
+1. ¿Qué diferencia hay entre WordPress.org y WordPress.com?
+2. ¿Qué información guarda `wp-config.php` y por qué es un archivo delicado?
+3. Ordena los pasos de una instalación manual de WordPress.
+
+**Unidad 4**
+
+1. Una empresa quiere publicar su horario de apertura y sus noticias semanales. ¿Qué sería página y qué sería entrada?
+2. ¿Qué diferencia hay entre una categoría y una etiqueta?
+3. Un becario va a escribir artículos que revisará su responsable antes de publicarlos. ¿Qué rol le asignas?
+
+**Unidad 5**
+
+1. ¿Por qué conviene elegir la estructura de enlaces permanentes antes de publicar contenido?
+2. ¿Qué ocurre si se olvida desmarcar la opción de visibilidad en buscadores al publicar la web?
+
+**Unidad 6**
+
+1. ¿Por qué no se deben editar directamente los archivos del tema? ¿Qué alternativa hay?
+2. ¿Qué riesgos tiene instalar un tema *nulled*?
+3. ¿Qué diferencia hay entre un menú y un widget?
+
+**Unidad 7**
+
+1. Enumera los cinco criterios para elegir un plugin.
+2. ¿Es suficiente desactivar un plugin que no se usa? Explica por qué.
+
+**Unidades 8 y 9**
+
+1. ¿Qué partes de la web diseña Elementor y cuáles aporta el tema o un plugin?
+2. Explica la relación entre contenedor y widget.
+3. ¿Por qué es importante definir colores y fuentes globales antes de maquetar?
+4. ¿Qué diferencia hay entre una plantilla y un template kit?
+
+**Unidades 10 y 11**
+
+1. ¿En qué orden se construye una web y por qué la cabecera y el pie van antes que las páginas?
+2. ¿Por qué hay que crear entradas de prueba antes de maquetar el blog?
+3. ¿Qué es el contenido dinámico y para qué sirve en una plantilla de entrada?
+
+**Unidad 12**
+
+1. Explica cómo funciona la caché de página y por qué acelera la web.
+2. ¿Qué es la regla 3-2-1 de las copias de seguridad?
+3. Nombra tres medidas contra los ataques de fuerza bruta.
+4. ¿Qué es la meta descripción y dónde se ve?
+
+**Unidad 13**
+
+1. ¿Qué cuatro páginas crea WooCommerce al instalarse y para qué sirve cada una?
+2. Una tienda vende camisetas en tres tallas y dos colores. ¿Qué tipo de producto usarías y cuántas variaciones tendría?
+3. ¿Qué diferencia hay entre los estados de pedido *En espera* y *Procesando*?
+4. ¿Por qué la caché no debe guardar las páginas *Carrito* y *Finalizar compra*?
+5. ¿Qué es el derecho de desistimiento y qué plazo tiene?
