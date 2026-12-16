@@ -186,10 +186,9 @@ Cuando el dominio y el hosting se contratan juntos, el proveedor configura las D
 
 ### Entorno de prácticas en el aula
 
-Para aprender no hace falta contratar nada. Hay tres opciones habituales:
+Para aprender no hace falta contratar nada. Hay dos opciones habituales:
 
-- **Servidor local**: XAMPP, Local o contenedores Docker en el propio ordenador.
-- **WordPress Playground**: WordPress completo que funciona dentro del navegador, sin instalar nada. Útil para demostraciones rápidas; no guarda el trabajo de forma permanente salvo que se exporte.
+- **Servidor local**: XAMPP, máquina virtual o contenedores Docker en el propio ordenador.
 - **Nube (AWS Academy)**: una instancia EC2 con Linux, Apache, PHP y MySQL/MariaDB (pila LAMP). Simula un VPS real y permite practicar la instalación manual de la unidad 3. Conviene tener en cuenta que la IP pública de la instancia puede cambiar al reiniciar el laboratorio; como WordPress guarda la dirección del sitio en la base de datos, se recomienda usar una IP elástica si el laboratorio lo permite, o actualizar la dirección tras cada reinicio.
 
 ## Unidad 3. WordPress como CMS
